@@ -1,0 +1,16 @@
+{
+  "schema": "colympus-workflow/1",
+  "agent": "songstrider",
+  "name": "Songstrider",
+  "model": "ACE-Step/Ace-Step1.5",
+  "model_file": "ace-step-1.5-xl.safetensors",
+  "crusoe_vm_type": "l40s-48gb.1x",
+  "vram_goal_gb": 20,
+  "est_model_gib": 16,
+  "mini_game": "Chord Trail",
+  "licence_id": "mit",
+  "ai_label_required": false,
+  "attribution_required": false,
+  "voice_cloning_default": false,
+  "verified_date": "2026-12-25"
+}
