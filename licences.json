@@ -1,0 +1,22 @@
+{
+  "schema": "licences/1",
+  "package": "songstrider",
+  "read": "2026-12-25",
+  "licences": [
+    {
+      "id": "mit",
+      "name": "MIT License",
+      "class": "unrestricted",
+      "url": "https://github.com/ACE-Step/Ace-Step1.5/blob/main/LICENSE",
+      "source_read": "https://github.com/ACE-Step/Ace-Step1.5 2026-12-25",
+      "commercial_model_use": true,
+      "commercial_outputs": true,
+      "files": [
+        "ace-step-1.5-xl.safetensors"
+      ],
+      "terms": [
+        "Permissive MIT license with zero revenue cap. Keep LICENSE file beside weights."
+      ]
+    }
+  ]
+}
