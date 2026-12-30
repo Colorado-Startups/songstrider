@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: Apache-2.0
-// Pure Web Standards Brand v5.10.0 light-only Sample-Mode mini-game for Songstrider.
+// Pure Web Standards Brand v6.1.0 light-only Sample-Mode mini-game for Songstrider.
 const AGENT = {"slug":"songstrider","name":"Songstrider","modelId":"ACE-Step/Ace-Step1.5","licenceId":"mit","revenueCapUsd":null,"aiLabelRequired":false,"attributionRequired":false,"miniGame":"Chord Trail"};
 
 function el(tag, attrs = {}, text) {

@@ -45,7 +45,7 @@ test('songstrider passes MCP, skeleton, game, strict CSP, and GLB conformance', 
   assert.ok(buildMinimalGlb({ name: "Songstrider" }).byteLength > 20);
 });
 
-test('songstrider enforces Brand v5.10.0 light-only, 15 weight extensions, licences.json, and OSS purity', () => {
+test('songstrider enforces Brand v6.1.0 light-only, 15 weight extensions, licences.json, and OSS purity', () => {
   const css = readFileSync(new URL('../game/public/styles.css', import.meta.url), 'utf8');
   assert.ok(css.includes('color-scheme: only light'));
   assert.equal(css.includes('data-theme="dark"'), false);
