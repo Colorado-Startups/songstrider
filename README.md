@@ -11,6 +11,7 @@ Launch themes and instrumental beds with MIT-licensed ACE-Step 1.5 XL on Crusoe 
 | Licence | `mit` (`unrestricted`) |
 | Mini-Game | Chord Trail (Sample Mode `$0`, `0` XP) |
 | Prop | Clockwork Cittern |
+| 3D Model | `game/public/songstrider.glb` (`1,130,936` B, `15,692` tris, `Greeting`, `Dance`, `Battle` clips) |
 | Handoffs | vidionys, vocalrie, gameia |
 
 ## Run checks
